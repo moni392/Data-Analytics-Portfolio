@@ -1,4 +1,13 @@
-# Data-Analytics-Portfolio
-Welcome to my data analytics repository! Here, I document my end-to-end data analysis projects, SQL queries, Python notebooks, and interactive dashboards.
+# Data-Analytics-Portfoli
+# Retail-Business-Performance-Dashboard
+Project Introduction
+Business Problem
+Dataset Description
+Data Cleaning and Transformation 
+Data Model
+DAX Model
+Dashboard Sreenshorts
+Key Business Insights
+Skill Demonstrated
 <br>
 Author - Moneera Naaz
